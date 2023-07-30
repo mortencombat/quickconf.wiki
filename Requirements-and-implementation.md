@@ -26,17 +26,15 @@
 - Move scaffolding/implementation to separate package
 
 # Implementation
-## Relevant frameworks:
+## Relevant frameworks
 - tomllib
 - Dynaconf
 
-
-PLAN:
-  Default behaviour will be to read all settings from toml/dict.
-  Options can be specified explicitly, in a list of options. In this case, supported options can be:
-    a) Limited to specified options
-    b) Include all options in toml/dict
-  By default, options are accessible as attributes (via __getattr__) and via indexing (via __getitem__).
-  Options can also be added explicitly to configuration, to support IDE autocomplete and typing.
-    This requires subclassing of Configuration.
-  
+## Planned implementation
+Default behaviour will be to read all settings from toml/dict.
+Options can be specified explicitly, in a list of options. In this case, supported options can be:
+a) Limited to specified options
+b) Include all options in toml/dict
+By default, options are accessible as attributes (via __getattr__) and via indexing (via __getitem__).
+Options can also be added explicitly to configuration, to support IDE autocomplete and typing.
+This requires subclassing of Configuration.
